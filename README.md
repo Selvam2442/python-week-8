@@ -28,11 +28,11 @@ The project processes various features including:
 1.  **Sales Over Time**: A line chart showing the fluctuation of actual sales data throughout the recorded period.
 <img width="766" height="583" alt="image" src="https://github.com/user-attachments/assets/045ab63c-9ee6-40ce-8a3f-7e83e235d8b3" />
   
-3.  **Sales by Region**: A bar chart comparing total revenue across different store regions.
+2.  **Sales by Region**: A bar chart comparing total revenue across different store regions.
 <img width="1295" height="742" alt="image" src="https://github.com/user-attachments/assets/30340481-e884-451d-9dc4-2a3d1c7f5644" />
 
-5.  **Sales Forecast**: A plot overlaying historical sales with a 30-day linear projection.
-<img width="766" height="583" alt="image" src="https://github.com/user-attachments/assets/259e30a6-2d3b-42b9-8924-46596643ecbe" />
+3.  **Sales Forecast**: A plot overlaying historical sales with a 30-day linear projection.
+<img width="737" height="602" alt="image" src="https://github.com/user-attachments/assets/da6dc065-1ab3-49e6-9831-84d7203f6e53" />
 
 
 ## How to Run
